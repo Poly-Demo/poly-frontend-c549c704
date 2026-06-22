@@ -6,14 +6,17 @@ import {
   Phone,
   MapPin,
 } from 'lucide-react';
+import { useAppTitle } from '../lib/app-title-context';
 
 const Footer = () => {
+  const title = useAppTitle();
+
   return (
     <footer className="bg-gray-900 text-white">
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           <div>
-            <h3 className="text-xl font-bold mb-4">PolyShopping</h3>
+            <h3 className="text-xl font-bold mb-4">{title}</h3>
             <p className="text-gray-400 mb-4">
               Your trusted online shopping destination for all your needs.
               Quality products, secure transactions, fast delivery.
